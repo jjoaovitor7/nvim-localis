@@ -15,6 +15,15 @@ git -c user.name="<name>" \
     commit -m "<message>"
 ```
 
+### Clone
+```bash
+git clone <link>
+```
+#### Only .git
+```bash
+git clone --no-checkout <link>
+```
+
 ### Add / Rm all files to / from staged area
 ```bash
 git add .
