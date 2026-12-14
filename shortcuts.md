@@ -27,6 +27,14 @@
 
 **d**          - rm file
 
+**w**          - moves forward to the start of the next word
+
+**b**          - moves backward to the start of the current or previous word
+
+**e**          - moves forward to the end of the current or next word
+
+**%**          - jumps to the matching pair (ex.: (), [], {}, ...)
+
 **[ctrl]w↑**   - navigate to up window
 
 **[ctrl]w↓**   - navigate to down window
